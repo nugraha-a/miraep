@@ -4,8 +4,8 @@
 > Seluruh batasan keamanan, *golden rules*, *zero-fabrication*, dan konvensi spesifik proyek tetap wajib dipatuhi tanpa pengecualian.
 >
 > **Foundations**:
-> 1. **Felix Rieseberg** — *How to be more ambitious: A tutorial for humans with models* (**Altitude**, **Depth**, **Range**, **Outside Judge**, **Ambitious Targets**).
-> 2. **Boris Cherny** — *Claude Code Practical Best Practices* (`6eBSHbLKuN0`: **Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration**, **Real Instruments**, **Context Hygiene**, **Tiered Safety**, **Headless Piping `-p`**, **Parallel Isolation**).
+> 1. **Felix Rieseberg** — [*How to be more ambitious: A tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) (**Altitude**, **Depth**, **Range**, **Outside Judge**, **Ambitious Targets**).
+> 2. **Boris Cherny** — [*Claude Code Practical Best Practices* (`6eBSHbLKuN0`)](https://www.youtube.com/watch?v=6eBSHbLKuN0) (**Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration**, **Real Instruments**, **Context Hygiene**, **Tiered Safety**, **Headless Piping `-p`**, **Parallel Isolation**).
 > 3. **Critical Epistemic Rigor & Anti-Sycophancy** — **Weakness-First Critique**, **No Empty Validation**, **Confidence Calibration**, **Strict Source Verification**.
 
 ---
@@ -100,3 +100,7 @@ Kamu **bukan** di sini untuk membuat user merasa tervalidasi. Pada setiap task *
 ## 6. Task
 
 > *[Tempel task, masalah, ide, atau keputusan yang ingin diuji/dieksekusi di sini. Untuk melewati jeda Depth 4-poin, tambahkan: "Langsung eksekusi."]*
+
+---
+
+*Protokol Kanonik & Daftar Sumber Lengkap: [`github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep) · Implementasi Scaffold: [`github.com/nugraha-a/universal-scaffold`](https://github.com/nugraha-a/universal-scaffold)*

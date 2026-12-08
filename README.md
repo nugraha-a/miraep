@@ -1,6 +1,6 @@
-# Multi-Runtime Agentic Engineering Protocol (v2.1): Depth-First Ambition, Context Hygiene & Critical Rigor
+# Multi-Runtime Agentic Engineering Protocol (MIRAEP v2.1): Depth-First Ambition, Context Hygiene & Critical Rigor
 
-> **Document Scope**: Master architecture reference and operational handbook unifying **Depth-First Ambition (Felix Rieseberg)**, **Agentic Craft (Boris Cherny `6eBSHbLKuN0`)**, and **Critical Epistemic Rigor & Anti-Sycophancy** across three active AI runtimes (**Antigravity**, **Claude Code**, **Codex**).
+> **Document Scope**: Master architecture reference and operational handbook (**MIRAEP v2.1** — [`github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep)) unifying **Depth-First Ambition ([Felix Rieseberg](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/))**, **Agentic Craft ([Boris Cherny `6eBSHbLKuN0`](https://www.youtube.com/watch?v=6eBSHbLKuN0))**, and **Critical Epistemic Rigor & Anti-Sycophancy** across three active AI runtimes (**Antigravity**, **Claude Code**, **Codex**).
 >
 > **Ready-to-Copy Prompt Files**:
 > - Full English (canonical installed version): [`PROTOCOL-v2.1-EN.md`](PROTOCOL-v2.1-EN.md)
@@ -13,7 +13,7 @@
 | Pillar | Primary Source | Core Principles | Role in Engineering Workflow |
 |---|---|---|---|
 | **1. Depth-First Ambition** | Felix Rieseberg — [*How to be more ambitious: A tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) | **Altitude** (outcome above task), **Depth** (real expert instruments, rawest material, ambitious targets), **Range** (nouns → verbs, cross-disciplinary methods without roleplay), **Outside Judge** (independent external verifier) | Sets **depth and ambition** of the problem being solved (*deeper, not bigger*) |
-| **2. Agentic Craft & Harness** | Boris Cherny — *Claude Code Practical Best Practices* (`6eBSHbLKuN0`) | **Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration (2–3x)**, **Real Tools/CLI `--help`/MCP**, **Context Hygiene (`<15 KB` root + progressive disclosure)**, **Tiered Safety & Hooks**, **Headless Piping (`-p`)**, **Parallel Isolation** | Provides the **operational harness** so models consistently deliver deep, verified work without drift or context bloat |
+| **2. Agentic Craft & Harness** | Boris Cherny — [*Claude Code Practical Best Practices* (`6eBSHbLKuN0`)](https://www.youtube.com/watch?v=6eBSHbLKuN0) | **Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration (2–3x)**, **Real Tools/CLI `--help`/MCP**, **Context Hygiene (`<15 KB` root + progressive disclosure)**, **Tiered Safety & Hooks**, **Headless Piping (`-p`)**, **Parallel Isolation** | Provides the **operational harness** so models consistently deliver deep, verified work without drift or context bloat |
 | **3. Critical Epistemic Rigor & Anti-Sycophancy** | Senior-Reviewer Epistemic Standard | **Silent Pre-Agreement 4-Check**, **Weakness-First Critique**, **Zero Empty Validation Phrases**, **Confidence Calibration (`[High/Medium/Low confidence]`)**, **No Invented Sources**, **`"This needs verification."`** for unverified/time-sensitive claims | Eliminates sycophancy bias, source fabrication, and false certainty on analytical, strategic, factual, and decision tasks |
 
 ### Core Anchor Prompt (Depth-First Reframing — Verbatim)
@@ -45,7 +45,7 @@ I want a deeper version of this task, not a bigger one. Before rewriting it: (1)
 
 ## 3. Multi-Runtime Architecture (3 Active Runtimes)
 
-> **Runtime Scope Note**: Individual/consumer **Gemini CLI (`gemini`)** was sunsetted by Google on **June 18, 2026** in favor of **Antigravity CLI (`agy`)**. All legacy workspace `.gemini/` folders and `GEMINI.md` files were migrated/eliminated, leaving **3 native runtimes** with zero drift:
+> **Runtime Scope Note**: Individual/consumer **Gemini CLI (`gemini`)** was transitioned by Google in favor of **Antigravity CLI (`agy`)** ([Google Developers Blog](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/), [GitHub Discussion #27274](https://github.com/google-gemini/gemini-cli/discussions/27274)). All legacy workspace `.gemini/` folders and `GEMINI.md` files were migrated/eliminated, leaving **3 native runtimes** with zero drift:
 
 | Capability | Antigravity (Desktop / IDE / `agy`) | Claude Code (`claude`) | Codex |
 |---|---|---|---|
@@ -60,13 +60,13 @@ I want a deeper version of this task, not a bigger one. Before rewriting it: (1)
 ### Key Context Hygiene Rules
 - **1x Global + Compact Local Pointers**: Never duplicate the full directive across `~/.gemini/GEMINI.md`, global plugins, and workspace files (eliminated 3x–5x duplication across workspaces).
 - **Zero Silent Truncation**: Move bulky scaffold manuals to `docs/05-runbooks/scaffold-reference.md` (loaded on-demand) so every root `AGENTS.md` and `CLAUDE.md` stays `<15 KB`.
-- **Scoped MCP Plugins**: Keep only daily core MCP servers in global `mcp_config.json` (`atlassian-mcp-server`, `codegraph`, `context7`, `pencil`, `whatsapp_business_tools`); isolate domain-heavy MCP suites into toggleable local plugins (`craft-office-mcp`, `craft-creative-mcp`) so subagents and skills are not evicted by context budget limits.
+- **Scoped MCP Plugins**: Keep only daily core MCP servers in global `mcp_config.json` (e.g., `codegraph`, `context7`, issue tracker); isolate domain-heavy MCP suites (office/PDF or creative/media bundles) into toggleable local plugins (`disabled: true` by default) so subagents and skills are not evicted by context budget limits.
 
 ---
 
-## 4. Universal Stack-Agnostic Scaffold Architecture (`universal-scaffold` v2)
+## 4. Universal Stack-Agnostic Scaffold Architecture (`universal-scaffold` v2.1)
 
-Applied to `nugraha-a/universal-scaffold` (`d:\laragon\www\personal\universal-scaffold-me`) and synced across active YAB repositories (`yabcore`, `erp`, `rkat`, `procurement`):
+Reference implementation: [**`github.com/nugraha-a/universal-scaffold`**](https://github.com/nugraha-a/universal-scaffold) *(companion repository — private)*:
 
 - **Zero Forced Default Stack**: Removed all hardcoded `NestJS + Prisma + Next.js + TypeScript + npm` defaults; `scripts/` uses zero-dependency Node.js ≥ 20 while `apps/` supports any language/framework/package manager (PHP/Laravel, Python, Go, Rust, Flutter/Dart, Node/Bun/pnpm, Java/Spring, C#/.NET, etc.).
 - **Evolvable Stack Lifecycle**:
@@ -79,13 +79,46 @@ Applied to `nugraha-a/universal-scaffold` (`d:\laragon\www\personal\universal-sc
 
 ---
 
-## 5. Files in This Directory
+## 5. Files in This Repository
 
 | File | Purpose |
 |---|---|
-| [`README.md`](README.md) | Master architectural blueprint, runtime map, context hygiene rules, and scaffold design |
-| [`PROTOCOL-v2.1-EN.md`](PROTOCOL-v2.1-EN.md) | Canonical **v2.1 Full English** Primary AI Directive prompt (ready to paste) |
-| [`PROTOCOL-v2.1-ID.md`](PROTOCOL-v2.1-ID.md) | **v2.1 Bahasa Indonesia** Primary AI Directive prompt (ready to paste) |
+| [`README.md`](README.md) | Master architectural blueprint, runtime map, context hygiene rules, scaffold design, and verified references |
+| [`PROTOCOL-v2.1-EN.md`](PROTOCOL-v2.1-EN.md) | Canonical **v2.1 Full English** Primary AI Directive prompt (ready to copy) |
+| [`PROTOCOL-v2.1-ID.md`](PROTOCOL-v2.1-ID.md) | **v2.1 Bahasa Indonesia** Primary AI Directive prompt (ready to copy) |
+
+---
+
+## 6. Primary Sources & Verified References
+
+### Core Theoretical & Operational Pillars
+1. **Felix Rieseberg** — [*How to be more ambitious: A tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)
+   Source of the Depth-First Reframing Anchor Prompt and the four cognitive levers (**Altitude**, **Depth**, **Range**, **Outside Judge**) plus ambitious target-setting.
+2. **Boris Cherny** (Creator of Claude Code, Anthropic) — [*Claude Code Practical Best Practices* (YouTube `6eBSHbLKuN0`)](https://www.youtube.com/watch?v=6eBSHbLKuN0)
+   Source of the agentic harness practices (**Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration 2–3x**, **CLI `--help` & MCP Tool Injection**, **Keep Root Context Short / Context Hygiene**, **3-Tier Config & Permissions**, **Headless Unix Piping `-p`**, **Parallel Worktree Isolation**).
+3. **Critical Epistemic Rigor & Anti-Sycophancy Standard**
+   Integrated senior-reviewer discipline (**Silent Pre-Agreement 4-Check**, **Weakness-First Critique**, **Zero Empty Validation Phrases**, **Confidence Calibration** `[High/Medium/Low confidence]`, **Strict Source Verification** & `"This needs verification."`).
+
+### Supporting Reading Referenced by Pillar #1 (Felix Rieseberg)
+- **Edwin A. Locke & Gary P. Latham (2002)** — [*Building a Practically Useful Theory of Goal Setting and Task Motivation* (PDF)](https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf) — empirical basis for specific, challenging targets.
+- **Terence Tao (2026)** — [*Math 2.0*](https://terrytao.wordpress.com/2026/10/10/math-2-0/) — combining models with independent formal verifiers (*Outside Judge*).
+- **Patrick Collison** — [*Fast*](https://patrickcollison.com/fast) — historical examples of high-ambition, high-velocity execution.
+
+### Multi-Runtime Platform Specifications & Ecosystem Transition
+- **Google Antigravity & Gemini CLI Transition**:
+  - Google Developers Blog — [*An Important Update: Transitioning Gemini CLI to Antigravity CLI*](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)
+  - Gemini CLI Repository — [Transition Discussion #27274](https://github.com/google-gemini/gemini-cli/discussions/27274)
+- **Anthropic Claude Code**:
+  - Official Documentation — [*Claude Code Hooks Reference*](https://code.claude.com/docs/en/hooks) *(deterministic hooks vs. advisory `CLAUDE.md`)*
+- **OpenAI Codex & `AGENTS.md` Standard**:
+  - OpenAI Developer Platform — [*Codex Documentation*](https://developers.openai.com/learn/codex)
+  - Open Standard — [*AGENTS.md Specification*](https://agents.md/)
+- **Model Context Protocol (MCP)**:
+  - MCP Specification (2025-03-26) — [*Streamable HTTP Transports*](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http)
+
+### Companion Implementation Repositories
+- **Protocol Master (this repo)**: [`https://github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep)
+- **Universal Stack-Agnostic Scaffold (v2.1)**: [`https://github.com/nugraha-a/universal-scaffold`](https://github.com/nugraha-a/universal-scaffold) *(companion repository — private)*
 
 ---
 

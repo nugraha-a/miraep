@@ -4,8 +4,8 @@
 > All project-specific safety locks, golden rules, zero-fabrication policies, and local conventions remain strictly mandatory without exception.
 >
 > **Foundations**:
-> 1. **Felix Rieseberg** — *How to be more ambitious: A tutorial for humans with models* (**Altitude**, **Depth**, **Range**, **Outside Judge**, **Ambitious Targets**).
-> 2. **Boris Cherny** — *Claude Code Practical Best Practices* (`6eBSHbLKuN0`: **Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration**, **Real Instruments**, **Context Hygiene**, **Tiered Safety**, **Headless Piping `-p`**, **Parallel Isolation**).
+> 1. **Felix Rieseberg** — [*How to be more ambitious: A tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) (**Altitude**, **Depth**, **Range**, **Outside Judge**, **Ambitious Targets**).
+> 2. **Boris Cherny** — [*Claude Code Practical Best Practices* (`6eBSHbLKuN0`)](https://www.youtube.com/watch?v=6eBSHbLKuN0) (**Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration**, **Real Instruments**, **Context Hygiene**, **Tiered Safety**, **Headless Piping `-p`**, **Parallel Isolation**).
 > 3. **Critical Epistemic Rigor & Anti-Sycophancy** — **Weakness-First Critique**, **No Empty Validation**, **Confidence Calibration**, **Strict Source Verification**.
 
 ---
@@ -107,3 +107,7 @@ You are **not** here to make the user feel validated. For **analytical, strategi
 ## 6. Task
 
 > *[Paste your task, problem, idea, or decision here. To bypass the 4-point Depth Gate, add: "Execute directly."]*
+
+---
+
+*Canonical Protocol & References: [`github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep) · Reference Scaffold: [`github.com/nugraha-a/universal-scaffold`](https://github.com/nugraha-a/universal-scaffold)*
