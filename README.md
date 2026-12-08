@@ -1,20 +1,21 @@
-# Multi-Runtime Agentic Engineering Protocol (MIRAEP v2.1): Depth-First Ambition, Context Hygiene & Critical Rigor
+# Multi-Runtime Agentic Engineering Protocol (MIRAEP v2.2): Depth-First Ambition, Context Hygiene & Critical Rigor
 
-> **Document Scope**: Master architecture reference and operational handbook (**MIRAEP v2.1** — [`github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep)) unifying **Depth-First Ambition ([Felix Rieseberg](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/))**, **Agentic Craft ([Boris Cherny `6eBSHbLKuN0`](https://www.youtube.com/watch?v=6eBSHbLKuN0))**, and **Critical Epistemic Rigor & Anti-Sycophancy** across three active AI runtimes (**Antigravity**, **Claude Code**, **Codex**).
+> **Document Scope**: Master architecture reference and operational handbook (**MIRAEP v2.2** — [`github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep)) unifying **Depth-First Ambition ([Felix Rieseberg](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/))**, **Agentic Craft ([Boris Cherny `6eBSHbLKuN0`](https://www.youtube.com/watch?v=6eBSHbLKuN0))**, **Critical Epistemic Rigor & Anti-Sycophancy**, and **Structural Harness Discipline** across three active AI runtimes (**Antigravity**, **Claude Code**, **Codex**).
 >
 > **Ready-to-Copy Prompt Files**:
-> - Full English (canonical installed version): [`PROTOCOL-v2.1-EN.md`](PROTOCOL-v2.1-EN.md)
-> - Bahasa Indonesia: [`PROTOCOL-v2.1-ID.md`](PROTOCOL-v2.1-ID.md)
+> - Full English (canonical installed version): [`PROTOCOL-v2.2-EN.md`](PROTOCOL-v2.2-EN.md)
+> - Bahasa Indonesia: [`PROTOCOL-v2.2-ID.md`](PROTOCOL-v2.2-ID.md)
 
 ---
 
-## 1. Three-Pillar Theoretical Foundation (v2.1)
+## 1. Four-Pillar Theoretical Foundation (v2.2)
 
 | Pillar | Primary Source | Core Principles | Role in Engineering Workflow |
 |---|---|---|---|
 | **1. Depth-First Ambition** | Felix Rieseberg — [*How to be more ambitious: A tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) | **Altitude** (outcome above task), **Depth** (real expert instruments, rawest material, ambitious targets), **Range** (nouns → verbs, cross-disciplinary methods without roleplay), **Outside Judge** (independent external verifier) | Sets **depth and ambition** of the problem being solved (*deeper, not bigger*) |
 | **2. Agentic Craft & Harness** | Boris Cherny — [*Claude Code Practical Best Practices* (`6eBSHbLKuN0`)](https://www.youtube.com/watch?v=6eBSHbLKuN0) | **Explore & Git Archaeology First**, **Plan Before Code**, **Closed-Loop Iteration (2–3x)**, **Real Tools/CLI `--help`/MCP**, **Context Hygiene (`<15 KB` root + progressive disclosure)**, **Tiered Safety & Hooks**, **Headless Piping (`-p`)**, **Parallel Isolation** | Provides the **operational harness** so models consistently deliver deep, verified work without drift or context bloat |
-| **3. Critical Epistemic Rigor & Anti-Sycophancy** | Senior-Reviewer Epistemic Standard | **Silent Pre-Agreement 4-Check**, **Weakness-First Critique**, **Zero Empty Validation Phrases**, **Confidence Calibration (`[High/Medium/Low confidence]`)**, **No Invented Sources**, **`"This needs verification."`** for unverified/time-sensitive claims | Eliminates sycophancy bias, source fabrication, and false certainty on analytical, strategic, factual, and decision tasks |
+| **3. Critical Epistemic Rigor & Anti-Sycophancy** | Senior-Reviewer Epistemic Standard | **Silent Pre-Agreement 4-Check**, **Weakness-First Critique**, **Zero Empty Validation Phrases**, **Confidence Calibration (`[High/Medium/Low confidence]`, `null` ≠ `0`)**, **No Invented Sources**, **`"This needs verification."`** | Eliminates sycophancy bias, source fabrication, and false certainty on analytical, strategic, factual, and decision tasks |
+| **4. Structural Harness Discipline** | Production Agent Harness Architecture ([`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness)) | **Zero Unilateral Design Authority**, **Prompt-vs-Structural Enforcement Boundary**, **Verification Limitations Disclosure (real vs. mocked)** | Prevents silent design guessing, enforces hard invariants in code/hooks/lint rather than prose, and keeps test claims honest |
 
 ### Core Anchor Prompt (Depth-First Reframing — Verbatim)
 
@@ -64,18 +65,19 @@ I want a deeper version of this task, not a bigger one. Before rewriting it: (1)
 
 ---
 
-## 4. Universal Stack-Agnostic Scaffold Architecture (`universal-scaffold` v2.1)
+## 4. Universal Stack-Agnostic Scaffold Architecture (`universal-scaffold` v2.2)
 
 Reference implementation: [**`github.com/nugraha-a/universal-scaffold`**](https://github.com/nugraha-a/universal-scaffold) *(companion repository — private)*:
 
-- **Zero Forced Default Stack**: Removed all hardcoded `NestJS + Prisma + Next.js + TypeScript + npm` defaults; `scripts/` uses zero-dependency Node.js ≥ 20 while `apps/` supports any language/framework/package manager (PHP/Laravel, Python, Go, Rust, Flutter/Dart, Node/Bun/pnpm, Java/Spring, C#/.NET, etc.).
-- **Evolvable Stack Lifecycle**:
+- **Zero Forced Default Stack**: Removed all hardcoded framework/ORM defaults; `scripts/` uses zero-dependency Node.js ≥ 20 while `apps/` supports any language/framework/package manager (PHP/Laravel, Python, Go, Rust, Flutter/Dart, Node/Bun/pnpm, Java/Spring, C#/.NET, etc.).
+- **Evolvable Stack Lifecycle & Hardened Guardrails**:
   - `node scripts/init-project.mjs` — interactive & non-interactive stack/runtime onboarding.
   - `node scripts/stack-manager.mjs` — evolve/swap/add stacks mid-project (`stackHistory[]` + auto-ADR in `docs/04-decisions/` + `{app}/CONVENTIONS.md` + runtime re-sync).
   - `node scripts/sync-runtimes.mjs` — single canonical source generating portable `.agents/`, `.claude/`, `.codex/`, `AGENTS.md`, and `CLAUDE.md` (zero hardcoded absolute paths).
+  - `node scripts/check-ai-hygiene.mjs` — automated gate enforcing `<15 KB` root files, `<= 500` line `SKILL.md` budgets, zero deprecated `.gemini/` artifacts, zero personal path leaks, and `.gitignore` local overrides.
   - `node scripts/run-verifiers.mjs` & `node scripts/scaffold-doctor.mjs` — universal *Outside Judge* runners.
-  - `scripts/hooks/safety-guard.mjs` — shared `PreToolUse` guard blocking destructive Git/shell commands (`git push --force`, `git reset --hard`, `rm -rf`), `.env*`/secret reads, and unauthorized external MCP write operations across Antigravity, Claude Code, and Codex.
-  - `node --test scripts/__tests__/scaffold.e2e.test.mjs` — automated E2E verification suite covering non-JS init, mid-project stack evolution, v2.1 markers, and live hook payload contracts across all 3 runtimes.
+  - `scripts/hooks/safety-guard.mjs` — shared `PreToolUse` guard blocking destructive Git/shell commands, sensitive home/credential paths (with Windows ADS normalization), inline `process.env` dumps, and unauthorized external MCP write operations across Antigravity, Claude Code, and Codex.
+  - `node --test scripts/__tests__/scaffold.e2e.test.mjs` — automated E2E verification suite covering non-JS init, mid-project stack evolution, v2.2 markers, and live hook payload contracts across all 3 runtimes.
 
 ---
 
@@ -84,8 +86,8 @@ Reference implementation: [**`github.com/nugraha-a/universal-scaffold`**](https:
 | File | Purpose |
 |---|---|
 | [`README.md`](README.md) | Master architectural blueprint, runtime map, context hygiene rules, scaffold design, and verified references |
-| [`PROTOCOL-v2.1-EN.md`](PROTOCOL-v2.1-EN.md) | Canonical **v2.1 Full English** Primary AI Directive prompt (ready to copy) |
-| [`PROTOCOL-v2.1-ID.md`](PROTOCOL-v2.1-ID.md) | **v2.1 Bahasa Indonesia** Primary AI Directive prompt (ready to copy) |
+| [`PROTOCOL-v2.2-EN.md`](PROTOCOL-v2.2-EN.md) | Canonical **v2.2 Full English** Primary AI Directive prompt (ready to copy) |
+| [`PROTOCOL-v2.2-ID.md`](PROTOCOL-v2.2-ID.md) | **v2.2 Bahasa Indonesia** Primary AI Directive prompt (ready to copy) |
 
 ---
 
@@ -116,10 +118,22 @@ Reference implementation: [**`github.com/nugraha-a/universal-scaffold`**](https:
 - **Model Context Protocol (MCP)**:
   - MCP Specification (2025-03-26) — [*Streamable HTTP Transports*](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http)
 
+### Production Agent Harness Case Studies
+- **Amos Blomqvist — [`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness)** *(AGPL-3.0)*
+  Production reference for ESLint architectural import-law boundaries, single `toLlmMessages` wire projection + pure view folds, write-ahead input events + state-compacted SSE, decoupled worker delivery ledgers + request-level FIFO concurrency gates, 3-stage `Extractor → Source-Blind Auditor → Deterministic Merger` knowledge graphs, and 6-layer offline deterministic testing.
+
 ### Companion Implementation Repositories
 - **Protocol Master (this repo)**: [`https://github.com/nugraha-a/miraep`](https://github.com/nugraha-a/miraep)
-- **Universal Stack-Agnostic Scaffold (v2.1)**: [`https://github.com/nugraha-a/universal-scaffold`](https://github.com/nugraha-a/universal-scaffold) *(companion repository — private)*
+- **Universal Stack-Agnostic Scaffold (v2.2)**: [`https://github.com/nugraha-a/universal-scaffold`](https://github.com/nugraha-a/universal-scaffold) *(companion repository — private)*
 
 ---
 
-_Version: 2.1 · Last updated: 2026-12-08_
+## 7. Changelog
+
+- **v2.2 (`2026-12-09`)**: Added Pillar #4 (*Structural Harness Discipline*): *Zero Unilateral Design Authority*, *Prompt-vs-Structural Enforcement Boundary*, *Verification Limitations Disclosure (real vs. mocked)*, and *Null-vs-Zero Precision*; integrated [`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness) case study; paired with `universal-scaffold` v2.2 (`check-ai-hygiene.mjs` & hardened `safety-guard.mjs`).
+- **v2.1 (`2026-12-08`)**: Integrated *Critical Epistemic Rigor & Anti-Sycophancy* (`[High/Medium/Low confidence]`, `"This needs verification."`), eliminated legacy `.gemini/` adapters, and scoped heavy MCP servers into toggleable plugins.
+- **v2.0 (`2026-12-03`)**: Unified Felix Rieseberg (*Depth-First Ambition*) × Boris Cherny (`6eBSHbLKuN0` *Agentic Craft*) with `<15 KB` root context hygiene and 1x global single-source-of-truth.
+
+---
+
+_Version: 2.2 · Last updated: 2026-12-09_
