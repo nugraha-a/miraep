@@ -88,6 +88,7 @@ Reference implementation: [**`github.com/nugraha-a/universal-scaffold`**](https:
 | [`README.md`](README.md) | Master architectural blueprint, runtime map, context hygiene rules, scaffold design, and verified references |
 | [`PROTOCOL-v2.2-EN.md`](PROTOCOL-v2.2-EN.md) | Canonical **v2.2 Full English** Primary AI Directive prompt (ready to copy) |
 | [`PROTOCOL-v2.2-ID.md`](PROTOCOL-v2.2-ID.md) | **v2.2 Bahasa Indonesia** Primary AI Directive prompt (ready to copy) |
+| [`docs/FIRST-PRINCIPLES-PRIMER.md`](docs/FIRST-PRINCIPLES-PRIMER.md) | **Pre-MIRAEP Cognitive Primer** — human onboarding & pre-prompt checklist (outside AI system prompts) |
 
 ---
 
